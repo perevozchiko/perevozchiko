@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Novi%20Sad,%20Serbia-1a1b27?style=for-the-badge&logo=googlemaps&logoColor=70a5fd" alt="Location: Novi Sad, Serbia">
+<img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/location.svg" alt="Location: Novi Sad, Serbia">
 <img src="https://komarev.com/ghpvc/?username=perevozchiko&label=Profile%20views&color=70a5fd&style=for-the-badge" alt="Profile views">
 
 </div>
@@ -50,7 +50,7 @@ let andrei = Developer {
 
 ### 🗂 [MLoCraft](https://github.com/perevozchiko/mlocraft)
 
-<img src="https://img.shields.io/badge/Rust-1a1b27?style=flat-square&logo=rust&logoColor=f74c00"> <img src="https://img.shields.io/badge/egui-1a1b27?style=flat-square"> <img src="https://img.shields.io/badge/SwiftUI-1a1b27?style=flat-square&logo=swift&logoColor=f05138"> <img src="https://img.shields.io/badge/SQLite-1a1b27?style=flat-square&logo=sqlite&logoColor=70a5fd"> <img src="https://img.shields.io/badge/PostgreSQL-1a1b27?style=flat-square&logo=postgresql&logoColor=70a5fd">
+<img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/rust.svg" alt="Rust"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/egui.svg" alt="egui"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/swiftui.svg" alt="SwiftUI"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/sqlite.svg" alt="SQLite"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/postgresql.svg" alt="PostgreSQL">
 
 Keyboard-driven hierarchical task manager and outliner for GTD: unlimited nesting, computed next actions, task dependencies, recurrence, contexts with schedules, saved views and dashboards.
 
@@ -78,9 +78,9 @@ Keyboard-driven hierarchical task manager and outliner for GTD: unlimited nestin
     <td width="50%" valign="top">
       <h3>💰 <a href="https://github.com/perevozchiko/budget-tinker">BudgetTinker</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Rust-1a1b27?style=flat-square&logo=rust&logoColor=f74c00">
-        <img src="https://img.shields.io/badge/egui-1a1b27?style=flat-square">
-        <img src="https://img.shields.io/badge/SQLite-1a1b27?style=flat-square&logo=sqlite&logoColor=70a5fd">
+        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/rust.svg" alt="Rust">
+        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/egui.svg" alt="egui">
+        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/sqlite.svg" alt="SQLite">
       </p>
       <p>Native desktop budgeting with envelope categories, transaction tracking, reports and imports. Everything is stored locally.</p>
       <a href="https://github.com/perevozchiko/budget-tinker">
@@ -90,9 +90,9 @@ Keyboard-driven hierarchical task manager and outliner for GTD: unlimited nestin
     <td width="50%" valign="top">
       <h3>📈 <a href="https://github.com/perevozchiko/capital-tracker">Capital Tracker</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Go-1a1b27?style=flat-square&logo=go&logoColor=00add8">
-        <img src="https://img.shields.io/badge/SQLite-1a1b27?style=flat-square&logo=sqlite&logoColor=70a5fd">
-        <img src="https://img.shields.io/badge/Web%20UI-1a1b27?style=flat-square&logo=javascript&logoColor=f7df1e">
+        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/go.svg" alt="Go">
+        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/sqlite.svg" alt="SQLite">
+        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/web-ui.svg" alt="Web UI">
       </p>
       <p>Net-worth tracking without the busywork: record account balances once a month and see how your capital changes over time.</p>
       <a href="https://github.com/perevozchiko/capital-tracker">
@@ -119,16 +119,13 @@ Keyboard-driven hierarchical task manager and outliner for GTD: unlimited nestin
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=perevozchiko&theme=tokyonight&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D" height="170" alt="GitHub streak">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=perevozchiko&theme=tokyonight" width="49%" alt="GitHub stats">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=perevozchiko&theme=tokyonight&timeZone=Europe/Belgrade" width="49%" alt="Commits by hour of day">
 
-<br>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=perevozchiko&theme=tokyonight" width="49%" alt="Top languages by commit">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=perevozchiko&theme=tokyonight" width="49%" alt="Top languages by repository">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=perevozchiko&theme=tokyonight" height="170" alt="GitHub stats">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=perevozchiko&theme=tokyonight" height="170" alt="Top languages by commit">
-
-<br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=perevozchiko&theme=tokyonight&timeZone=Europe/Belgrade" width="70%" alt="Commits by hour of day">
+<img src="https://streak-stats.demolab.com?user=perevozchiko&theme=tokyonight&hide_border=true&border_radius=4.5&date_format=j%20M%5B%20Y%5D" width="72%" alt="GitHub contribution streak">
 
 </div>
 
