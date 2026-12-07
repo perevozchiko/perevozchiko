@@ -30,6 +30,21 @@ Ships as a desktop app, a scriptable CLI, a self-hosted sync server and an early
 
 `Rust` · `egui` · `SwiftUI` · `SQLite` · `PostgreSQL`
 
+<a href="https://github.com/perevozchiko/mlocraft">
+  <img src="https://raw.githubusercontent.com/perevozchiko/mlocraft/main/docs/screenshots/outline-dark.png" alt="MLoCraft outline with the task inspector" width="100%">
+</a>
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/perevozchiko/mlocraft/main/docs/screenshots/active-actions-light.png" alt="MLoCraft Active Actions view in the light theme" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/perevozchiko/mlocraft/main/docs/screenshots/actions-by-context-dark.png" alt="MLoCraft active actions grouped by context" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Computed next actions across all projects</sub></td>
+    <td align="center"><sub>Active actions grouped by context</sub></td>
+  </tr>
+</table>
+
 <br>
 
 <table>
