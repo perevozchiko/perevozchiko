@@ -2,49 +2,70 @@
 
 # Andrei Perevozchikov
 
-**Software Developer · C++ / Rust / Go**
+**Software developer building local-first desktop tools in C++, Rust and Go**
 
-Building practical, local-first desktop applications with simple interfaces and reliable foundations.
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
+<img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
 
-[Featured projects](#featured-projects) · [All repositories](https://github.com/perevozchiko?tab=repositories)
+<br>
+
+I like software that starts instantly, keeps your data on your own machine and stays out of the way.<br>
+Most of what I build is native desktop tooling for personal productivity and finance.
 
 </div>
 
----
+<br>
 
-## Featured projects
+## 🛠 Projects
+
+### [MLoCraft](https://github.com/perevozchiko/mlocraft)
+
+Keyboard-driven hierarchical task manager and outliner for GTD: unlimited nesting, computed next actions, task dependencies, recurrence, contexts with schedules, saved views and dashboards.
+
+Ships as a desktop app, a scriptable CLI, a self-hosted sync server and an early iPhone client.
+
+`Rust` · `egui` · `SwiftUI` · `SQLite` · `PostgreSQL`
+
+<br>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://raw.githubusercontent.com/perevozchiko/budget-tinker/master/docs/screenshots/budgettinker.png">
-        <img src="https://raw.githubusercontent.com/perevozchiko/budget-tinker/master/docs/screenshots/budgettinker.png" alt="BudgetTinker desktop application screenshot" width="100%">
-      </a>
       <h3><a href="https://github.com/perevozchiko/budget-tinker">BudgetTinker</a></h3>
-      <p>Native, local-first desktop budgeting with envelope categories, transaction tracking, reports and imports.</p>
+      <p>Native desktop budgeting with envelope categories, transaction tracking, reports and imports. Everything is stored locally.</p>
       <p><code>Rust</code> · <code>egui</code> · <code>SQLite</code></p>
+      <a href="https://github.com/perevozchiko/budget-tinker">
+        <img src="https://raw.githubusercontent.com/perevozchiko/budget-tinker/master/docs/screenshots/budgettinker.png" alt="BudgetTinker main window" width="100%">
+      </a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://raw.githubusercontent.com/perevozchiko/capital-tracker/master/docs/screenshots/dashboard.png">
-        <img src="https://raw.githubusercontent.com/perevozchiko/capital-tracker/master/docs/screenshots/dashboard.png" alt="Capital Tracker dashboard screenshot" width="100%">
-      </a>
       <h3><a href="https://github.com/perevozchiko/capital-tracker">Capital Tracker</a></h3>
-      <p>Lightweight net-worth tracking: record account balances once a month and see how your capital changes over time.</p>
+      <p>Net-worth tracking without the busywork: record account balances once a month and see how your capital changes over time.</p>
       <p><code>Go</code> · <code>SQLite</code> · <code>Web UI</code></p>
+      <a href="https://github.com/perevozchiko/capital-tracker">
+        <img src="https://raw.githubusercontent.com/perevozchiko/capital-tracker/master/docs/screenshots/dashboard.png" alt="Capital Tracker dashboard" width="100%">
+      </a>
     </td>
   </tr>
 </table>
 
-*Click a screenshot to view it at full resolution.*
+<br>
 
-## What I work with
+## 📦 Earlier work
 
-**Languages:** C++, Rust, Go  
-**Desktop & UI:** Qt, egui, HTML/CSS/JavaScript  
-**Data & tooling:** SQLite, Git, GitHub Actions
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [Battle City](https://github.com/perevozchiko/battle-city) | Remake of the classic tank game | `C++` · `SFML` |
+| [Graphic Plotter](https://github.com/perevozchiko/graphic-plotter) | Function graph plotter with an expression parser | `C++` · `Qt` |
 
-I enjoy building maintainable software, native desktop tools and open-source projects.
+<br>
 
-## Earlier C++ projects
+<div align="center">
 
-[Battle City (SFML)](https://github.com/perevozchiko/battle-city) · [Graphic Plotter (Qt)](https://github.com/perevozchiko/graphic-plotter)
+[**All repositories →**](https://github.com/perevozchiko?tab=repositories)
+
+</div>
