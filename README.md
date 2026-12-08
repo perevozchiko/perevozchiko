@@ -57,19 +57,8 @@ Keyboard-driven hierarchical task manager and outliner for GTD: unlimited nestin
 > 🖥 Desktop app &nbsp;•&nbsp; ⌨️ Scriptable CLI &nbsp;•&nbsp; 🔄 Self-hosted sync server &nbsp;•&nbsp; 📱 Early iPhone client
 
 <a href="https://github.com/perevozchiko/mlocraft">
-  <img src="https://raw.githubusercontent.com/perevozchiko/mlocraft/main/docs/screenshots/outline-dark.png" alt="MLoCraft outline with the task inspector" width="100%">
+  <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/demos/mlocraft.gif" alt="MLoCraft tour: the outline with the task inspector, Active Actions and actions grouped by context" width="100%">
 </a>
-
-<table>
-  <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/perevozchiko/mlocraft/main/docs/screenshots/active-actions-light.png" alt="MLoCraft Active Actions view in the light theme" width="100%"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/perevozchiko/mlocraft/main/docs/screenshots/actions-by-context-dark.png" alt="MLoCraft active actions grouped by context" width="100%"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Computed next actions across all projects</sub></td>
-    <td align="center"><sub>Active actions grouped by context</sub></td>
-  </tr>
-</table>
 
 <br>
 
@@ -84,7 +73,7 @@ Keyboard-driven hierarchical task manager and outliner for GTD: unlimited nestin
       </p>
       <p>Native desktop budgeting with envelope categories, transaction tracking, reports and imports. Everything is stored locally.</p>
       <a href="https://github.com/perevozchiko/budget-tinker">
-        <img src="https://raw.githubusercontent.com/perevozchiko/budget-tinker/master/docs/screenshots/budgettinker.png" alt="BudgetTinker main window" width="100%">
+        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/demos/budgettinker.gif" alt="BudgetTinker tour: accounts, Available to Budget and the monthly budget table" width="100%">
       </a>
     </td>
     <td width="50%" valign="top">
@@ -96,7 +85,7 @@ Keyboard-driven hierarchical task manager and outliner for GTD: unlimited nestin
       </p>
       <p>Net-worth tracking without the busywork: record account balances once a month and see how your capital changes over time.</p>
       <a href="https://github.com/perevozchiko/capital-tracker">
-        <img src="https://raw.githubusercontent.com/perevozchiko/capital-tracker/master/docs/screenshots/dashboard.png" alt="Capital Tracker dashboard" width="100%">
+        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/demos/capital-tracker.gif" alt="Capital Tracker demo: dashboard, monthly balances, accounts, income, recurring expenses and FX rates" width="100%">
       </a>
     </td>
   </tr>
