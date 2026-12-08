@@ -66,24 +66,26 @@ Keyboard-driven hierarchical task manager and outliner for GTD: unlimited nestin
   <tr>
     <td width="50%" valign="top">
       <h3>💰 <a href="https://github.com/perevozchiko/budget-tinker">BudgetTinker</a></h3>
-      <p>
-        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/rust.svg" alt="Rust">
-        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/egui.svg" alt="egui">
-        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/sqlite.svg" alt="SQLite">
-      </p>
+      <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/rust.svg" alt="Rust">
+      <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/egui.svg" alt="egui">
+      <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/sqlite.svg" alt="SQLite">
       <p>Native desktop budgeting with envelope categories, transaction tracking, reports and imports. Everything is stored locally.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 <a href="https://github.com/perevozchiko/capital-tracker">Capital Tracker</a></h3>
+      <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/go.svg" alt="Go">
+      <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/sqlite.svg" alt="SQLite">
+      <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/web-ui.svg" alt="Web UI">
+      <p>Net-worth tracking without the busywork: record balances once a month and watch your capital change over time.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/perevozchiko/budget-tinker">
         <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/demos/budgettinker.gif" alt="BudgetTinker tour: accounts, Available to Budget and the monthly budget table" width="100%">
       </a>
     </td>
     <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/perevozchiko/capital-tracker">Capital Tracker</a></h3>
-      <p>
-        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/go.svg" alt="Go">
-        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/sqlite.svg" alt="SQLite">
-        <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/web-ui.svg" alt="Web UI">
-      </p>
-      <p>Net-worth tracking without the busywork: record account balances once a month and see how your capital changes over time.</p>
       <a href="https://github.com/perevozchiko/capital-tracker">
         <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/demos/capital-tracker.gif" alt="Capital Tracker demo: dashboard, monthly balances, accounts, income, recurring expenses and FX rates" width="100%">
       </a>
