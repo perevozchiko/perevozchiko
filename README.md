@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,55:3b4a8c,100:70a5fd&height=230&section=header&text=Andrei%20Perevozchikov&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=C%2B%2B%20engineer%20%E2%80%A2%20performance%20%E2%80%A2%20tooling%20%E2%80%A2%20AI-assisted%20development&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Andrei Perevozchikov">
 
 <a href="https://github.com/perevozchiko">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3500&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=C%2B%2B+engineer%2C+7+years+in+production;Profiling+on+real+devices;Tools+that+remove+manual+work;Side+projects+in+Rust+and+Go" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3500&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=C%2B%2B+engineer%2C+7+years+in+production;Profiling+on+real+devices;Tools+that+remove+manual+work;Side+projects+in+C%2B%2B%2C+Rust+and+Go" alt="Typing intro">
 </a>
 
 <br><br>
@@ -28,7 +28,10 @@ struct Developer {
         "tooling and AI-assisted development",
     };
     std::string_view before   = "client-server UAV control software, C++ / Qt on Linux";
-    std::string_view building = "cpp-event-store: a C++20 TCP event log for Linux";
+    std::array building {
+        "patchwright: binary delta patches for game updates, C++23",
+        "cpp-event-store: a C++20 TCP event log for Linux",
+    };
     std::array side_projects { "Rust", "Go", "Swift" };
 };
 ```
@@ -57,6 +60,21 @@ struct Developer {
 - **Shared modules:** integrated a cross-project C++ library through versioned contracts and adapters, and took it from v16 to v21.
 - **Production crashes:** investigate crashes from Sentry; one fix stopped a crash that had hit about 200 players.
 - **Tooling:** a content-porting pipeline built with an AI coding agent cut porting from one or two weeks to two or three days.
+
+<br>
+
+## 🧩 C++ side project
+
+### 📦 [patchwright](https://github.com/perevozchiko/patchwright)
+
+<img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/cpp23.svg" alt="C++23"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/cmake.svg" alt="CMake"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/github-actions.svg" alt="GitHub Actions">
+
+Binary delta patches for game updates, asset packs and firmware. When a large asset pack changes by a few files, players download a small patch instead of the whole pack, and the client rebuilds the new version and verifies it byte for byte.
+
+- **Content-defined chunking** (Gear rolling hash, FastCDC-style) finds edited, moved and reordered data.
+- **Byte-exact match extension:** a patch carries only what changed, 0.17% of a 12.4 MiB archive in the sample test.
+- **Safe to apply:** bounds-checked parser, `std::expected` errors, size and hash verification, tests against truncated and corrupted patches.
+- **CI** on GCC, Clang, Apple Clang and MSVC, plus an AddressSanitizer and UBSan build.
 
 <br>
 
