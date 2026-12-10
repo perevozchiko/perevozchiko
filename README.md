@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,55:3b4a8c,100:70a5fd&height=230&section=header&text=Andrei%20Perevozchikov&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Local-first%20desktop%20tools%20%E2%80%A2%20Rust%20%E2%80%A2%20Go%20%E2%80%A2%20C%2B%2B&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Andrei Perevozchikov">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,55:3b4a8c,100:70a5fd&height=230&section=header&text=Andrei%20Perevozchikov&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=C%2B%2B%20engineer%20%E2%80%A2%20performance%20%E2%80%A2%20tooling%20%E2%80%A2%20AI-assisted%20development&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Andrei Perevozchikov">
 
 <a href="https://github.com/perevozchiko">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3500&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=Software+that+starts+instantly;Your+data+stays+on+your+machine;Keyboard-first+productivity+tools;Rust+%E2%80%A2+Go+%E2%80%A2+C%2B%2B+%E2%80%A2+Swift" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3500&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=C%2B%2B+engineer%2C+7+years+in+production;Profiling+on+real+devices;Tools+that+remove+manual+work;Side+projects+in+Rust+and+Go" alt="Typing intro">
 </a>
 
 <br><br>
@@ -17,14 +17,19 @@
 
 ## 👋 About me
 
-```rust
-let andrei = Developer {
-    location:  "Novi Sad, Serbia 🇷🇸",
-    focus:     "native, local-first desktop tools for productivity & finance",
-    languages: &["Rust", "Go", "C++", "Swift", "TypeScript"],
-    editor:    "Neovim",
-    believes:  &["instant startup", "your data on your machine", "keyboard first"],
-    building:  "MLoCraft — a GTD outliner with CLI, sync server & iPhone client",
+```cpp
+struct Developer {
+    std::string_view location = "Novi Sad, Serbia 🇷🇸";
+    std::string_view role     = "C++ tech lead, mobile games (iOS / Android)";
+    std::array focus {
+        "performance on real devices",
+        "production crashes",
+        "shared C++ modules and build systems",
+        "tooling and AI-assisted development",
+    };
+    std::string_view before   = "client-server UAV control software, C++ / Qt on Linux";
+    std::string_view building = "cpp-event-store: a C++20 TCP event log for Linux";
+    std::array side_projects { "Rust", "Go", "Swift" };
 };
 ```
 
@@ -36,17 +41,29 @@ let andrei = Developer {
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=rust,go,cpp,c,swift,ts,js,lua,bash&perline=9&theme=dark" alt="Rust, Go, C++, C, Swift, TypeScript, JavaScript, Lua, Bash">
+<img src="https://skillicons.dev/icons?i=cpp,c,python,lua,bash,rust,go,swift,ts&perline=9&theme=dark" alt="C++, C, Python, Lua, Bash, Rust, Go, Swift, TypeScript">
 
 **Frameworks, data & tools**
 
-<img src="https://skillicons.dev/icons?i=qt,sqlite,postgres,linux,apple,neovim,git,githubactions&perline=8&theme=dark" alt="Qt, SQLite, PostgreSQL, Linux, macOS, Neovim, Git, GitHub Actions">
+<img src="https://skillicons.dev/icons?i=cmake,qt,linux,apple,git,githubactions,sqlite,postgres,neovim&perline=9&theme=dark" alt="CMake, Qt, Linux, macOS, Git, GitHub Actions, SQLite, PostgreSQL, Neovim">
 
 </div>
 
 <br>
 
-## 🚀 Featured projects
+## ⚡ C++ at work
+
+- **Performance:** profile every release with Tracy on low-end phones; raised average FPS on a Samsung Galaxy S8 from 17 to 21 (+23%).
+- **Shared modules:** integrated a cross-project C++ library through versioned contracts and adapters, and took it from v16 to v21.
+- **Production crashes:** investigate crashes from Sentry; one fix stopped a crash that had hit about 200 players.
+- **Tooling:** a content-porting pipeline built with an AI coding agent cut porting from one or two weeks to two or three days.
+
+<br>
+
+## 🚀 Side projects
+
+Native, local-first apps I build in my own time.
+
 
 ### 🗂 [MLoCraft](https://github.com/perevozchiko/mlocraft)
 
@@ -99,9 +116,11 @@ Keyboard-driven hierarchical task manager and outliner for GTD: unlimited nestin
 
 | | Project | Description | Stack |
 | :---: | :--- | :--- | :--- |
-| 🥗 | [NoviFood](https://github.com/perevozchiko/novifood) | Simple nutrition tracker for calories, meals and healthy habits | `TypeScript` |
-| 🪖 | [Battle City](https://github.com/perevozchiko/battle-city) | Remake of the classic tank game | `C++` · `SFML` |
+| 🗄 | [cpp-event-store](https://github.com/perevozchiko/cpp-event-store) | TCP event log for Linux: epoll networking, worker pool with backpressure, WAL with crash recovery (in progress) | `C++20` · `Linux` |
 | 📐 | [Graphic Plotter](https://github.com/perevozchiko/graphic-plotter) | Function graph plotter with an expression parser | `C++` · `Qt` |
+| 🪖 | [Battle City](https://github.com/perevozchiko/battle-city) | Remake of the classic tank game | `C++` · `SFML` |
+| 🤖 | [Taskvoy](https://github.com/perevozchiko/taskvoy) | Task board for AI agents: agents take tasks, a reviewer agent checks each report against the acceptance criteria | `Go` |
+| 🥗 | [NoviFood](https://github.com/perevozchiko/novifood) | Simple nutrition tracker for calories, meals and healthy habits | `TypeScript` |
 | ⚙️ | [nvim-config](https://github.com/perevozchiko/nvim-config) · [dotfiles](https://github.com/perevozchiko/dotfiles) | My Neovim setup in Lua and shell configuration | `Lua` · `Shell` |
 
 <br>
