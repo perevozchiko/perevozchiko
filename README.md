@@ -63,7 +63,7 @@ struct Developer {
 
 <br>
 
-## 🧩 C++ side project
+## 🧩 Open-source C++ library
 
 ### 📦 [patchwright](https://github.com/perevozchiko/patchwright)
 
