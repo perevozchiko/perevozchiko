@@ -73,6 +73,7 @@ Binary delta patches for game updates, asset packs and firmware. When a large as
 
 - **Content-defined chunking** (Gear rolling hash, FastCDC-style) finds edited, moved and reordered data.
 - **Byte-exact match extension:** a patch carries only what changed, 0.01% of a 12.4 MiB archive in the sample test.
+- **Whole build directories:** one patch updates a full game or firmware build; unchanged files cost a few bytes and moved files are found by content. Two numpy releases (52 MiB, 819 files) differ by a 324 KiB patch.
 - **Built for large files:** memory-mapped inputs, streaming apply and zstd-compressed patches. On a 262 MiB asset pack it builds the patch in 4.3 s, against 8.6 s for xdelta3 and 258 s for bsdiff, with the least memory ([benchmarks](https://github.com/perevozchiko/patchwright#measured)).
 - **Safe to apply:** bounds-checked parser, `std::expected` errors, size and hash verification, tests against truncated and corrupted patches.
 - **CI and releases** on GCC, Clang, Apple Clang and MSVC, plus an AddressSanitizer and UBSan build; [prebuilt binaries](https://github.com/perevozchiko/patchwright/releases) for Linux, macOS and Windows.
