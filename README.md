@@ -72,7 +72,7 @@ struct Developer {
 Binary delta patches for game updates, asset packs and firmware. When a large asset pack changes by a few files, players download a small patch instead of the whole pack, and the client rebuilds the new version and verifies it byte for byte.
 
 - **Content-defined chunking** (Gear rolling hash, FastCDC-style) finds edited, moved and reordered data.
-- **Byte-exact match extension:** a patch carries only what changed, 0.17% of a 12.4 MiB archive in the sample test.
+- **Byte-exact match extension:** a patch carries only what changed, 0.01% of a 12.4 MiB archive in the sample test.
 - **Safe to apply:** bounds-checked parser, `std::expected` errors, size and hash verification, tests against truncated and corrupted patches.
 - **CI** on GCC, Clang, Apple Clang and MSVC, plus an AddressSanitizer and UBSan build.
 
