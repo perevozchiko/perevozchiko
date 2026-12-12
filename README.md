@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,55:3b4a8c,100:70a5fd&height=230&section=header&text=Andrei%20Perevozchikov&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=C%2B%2B%20engineer%20%E2%80%A2%20performance%20%E2%80%A2%20tooling%20%E2%80%A2%20AI-assisted%20development&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Andrei Perevozchikov">
 
 <a href="https://github.com/perevozchiko">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3500&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=C%2B%2B+engineer%2C+7+years+in+production;Profiling+on+real+devices;Tools+that+remove+manual+work;Side+projects+in+C%2B%2B%2C+Rust+and+Go" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3500&pause=900&color=70A5FD&center=true&vCenter=true&width=640&lines=C%2B%2B+engineer%2C+7+years+in+production;Profiling+on+real+devices;Tools+that+remove+manual+work;Open-source+tools+for+AI+coding+agents" alt="Typing intro">
 </a>
 
 <br><br>
@@ -31,6 +31,8 @@ struct Developer {
     std::array building {
         "patchwright: binary delta patches for game updates, C++23",
         "cpp-event-store: a C++20 TCP event log for Linux",
+        "secretguard: keeps secrets away from AI coding agents, C++20",
+        "HotPath: 11 free C++ performance skills for Claude Code",
     };
     std::array side_projects { "Rust", "Go", "Swift" };
 };
@@ -63,7 +65,7 @@ struct Developer {
 
 <br>
 
-## 🧩 Open-source C++ library
+## 🧩 Open-source C++
 
 ### 📦 [patchwright](https://github.com/perevozchiko/patchwright)
 
@@ -77,6 +79,35 @@ Binary delta patches for game updates, asset packs and firmware. When a large as
 - **Built for large files:** memory-mapped inputs, streaming apply and zstd-compressed patches. On a 262 MiB asset pack it builds the patch in 4.3 s, against 8.6 s for xdelta3 and 258 s for bsdiff, with the least memory ([benchmarks](https://github.com/perevozchiko/patchwright#measured)).
 - **Safe to apply:** bounds-checked parser, `std::expected` errors, size and hash verification, tests against truncated and corrupted patches.
 - **CI and releases** on GCC, Clang, Apple Clang and MSVC, plus an AddressSanitizer and UBSan build; [prebuilt binaries](https://github.com/perevozchiko/patchwright/releases) for Linux, macOS and Windows.
+
+### 🔐 [secretguard](https://github.com/perevozchiko/secretguard)
+
+<img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/cpp20.svg" alt="C++20"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/claude-code.svg" alt="Claude Code"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/github-actions.svg" alt="GitHub Actions">
+
+Keeps your secrets away from AI coding agents on macOS and Linux. One `cat .env` or `env` and API keys end up in the model's context; secretguard is a small native hook in front of the agent's tools that stops it and leaves ordinary work alone.
+
+- **Blocks secret reads however they are spelled:** quoting, globs, symlinks, variables, `bash -c`, `eval`, `python -c` and recursive greps that would sweep `.env` in.
+- **Knows your real secrets:** stores only salted SHA-256 fingerprints and recognises those exact values in files, commands, URLs, tool output and prompts.
+- **Fails closed and protects itself:** a single C++20 binary with no dependencies, about 4 ms per tool call, tested in CI on Linux and macOS.
+
+### 🔥 [HotPath](https://github.com/perevozchiko/cpp-hotpath-skills)
+
+<img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/claude-code.svg" alt="Claude Code"> <img src="https://img.shields.io/badge/license-MIT-1a1b27?style=flat-square" alt="MIT">
+
+Eleven free Claude Code skills that make the agent work like a C++ performance engineer: measure first, find the real hotspot, fix it, prove it with numbers. Profiling with perf, callgrind, Instruments, simpleperf and Tracy, honest microbenchmarks, allocation hunting, data layout, frame budgets, sanitizers, crash triage, build time and Qt threading.
+
+<br>
+
+## 🛒 Guides and skill packs
+
+Paid material from the same C++ work, on [Gumroad](https://andreytransport.gumroad.com).
+
+| | Product | What's inside |
+| :---: | :--- | :--- |
+| 📘 | [Mobile Game Performance in C++](https://andreytransport.gumroad.com/l/mobile-game-performance-cpp) | Field guide with runnable code: frame budgets, allocations, data layout, job systems, thermal limits |
+| 🧭 | [Tech Lead OS for Claude Code](https://andreytransport.gumroad.com/l/tech-lead-os) | Skills, commands and reviewer agents for PR review, CI log triage, onboarding, tech debt and flaky tests |
+| 🚢 | [C++ Shipping Pack](https://andreytransport.gumroad.com/l/cpp-shipping-pack) | 4 Claude Code skills: Qt 5 to Qt 6 port, JNI bridge doctor, legacy C++ safety net, lockstep desync hunter |
+| ⏱ | [TickSafe for Godot 4](https://andreytransport.gumroad.com/l/ticksafe-godot) | Lives, chest timers and daily rewards that keep working when players change the phone's clock |
 
 <br>
 
