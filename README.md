@@ -71,6 +71,8 @@ struct Developer {
 
 <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/cpp23.svg" alt="C++23"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/cmake.svg" alt="CMake"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/github-actions.svg" alt="GitHub Actions">
 
+<a href="https://github.com/perevozchiko/patchwright"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/patchwright.png" alt="patchwright: patch build time on a 262 MiB asset pack, 4.3 s against 8.6 s for xdelta3 and 258 s for bsdiff" width="100%"></a>
+
 Binary delta patches for game updates, asset packs and firmware. When a large asset pack changes by a few files, players download a small patch instead of the whole pack, and the client rebuilds the new version and verifies it byte for byte.
 
 - **Content-defined chunking** (Gear rolling hash, FastCDC-style) finds edited, moved and reordered data.
@@ -84,6 +86,8 @@ Binary delta patches for game updates, asset packs and firmware. When a large as
 
 <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/cpp20.svg" alt="C++20"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/claude-code.svg" alt="Claude Code"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/github-actions.svg" alt="GitHub Actions">
 
+<a href="https://github.com/perevozchiko/secretguard"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/secretguard.png" alt="secretguard blocking cat .env, grep -r and environment dumps while allowing docker --env-file and builds" width="100%"></a>
+
 Keeps your secrets away from AI coding agents on macOS and Linux. One `cat .env` or `env` and API keys end up in the model's context; secretguard is a small native hook in front of the agent's tools that stops it and leaves ordinary work alone.
 
 - **Blocks secret reads however they are spelled:** quoting, globs, symlinks, variables, `bash -c`, `eval`, `python -c` and recursive greps that would sweep `.env` in.
@@ -94,6 +98,8 @@ Keeps your secrets away from AI coding agents on macOS and Linux. One `cat .env`
 
 <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/claude-code.svg" alt="Claude Code"> <img src="https://img.shields.io/badge/license-MIT-1a1b27?style=flat-square" alt="MIT">
 
+<a href="https://github.com/perevozchiko/cpp-hotpath-skills"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/hotpath.png" alt="HotPath: 11 free C++ performance skills for Claude Code" width="100%"></a>
+
 Eleven free Claude Code skills that make the agent work like a C++ performance engineer: measure first, find the real hotspot, fix it, prove it with numbers. Profiling with perf, callgrind, Instruments, simpleperf and Tracy, honest microbenchmarks, allocation hunting, data layout, frame budgets, sanitizers, crash triage, build time and Qt threading.
 
 <br>
@@ -102,12 +108,28 @@ Eleven free Claude Code skills that make the agent work like a C++ performance e
 
 Paid material from the same C++ work, on [Gumroad](https://andreytransport.gumroad.com).
 
-| | Product | What's inside |
-| :---: | :--- | :--- |
-| 📘 | [Mobile Game Performance in C++](https://andreytransport.gumroad.com/l/mobile-game-performance-cpp) | Field guide with runnable code: frame budgets, allocations, data layout, job systems, thermal limits |
-| 🧭 | [Tech Lead OS for Claude Code](https://andreytransport.gumroad.com/l/tech-lead-os) | Skills, commands and reviewer agents for PR review, CI log triage, onboarding, tech debt and flaky tests |
-| 🚢 | [C++ Shipping Pack](https://andreytransport.gumroad.com/l/cpp-shipping-pack) | 4 Claude Code skills: Qt 5 to Qt 6 port, JNI bridge doctor, legacy C++ safety net, lockstep desync hunter |
-| ⏱ | [TickSafe for Godot 4](https://andreytransport.gumroad.com/l/ticksafe-godot) | Lives, chest timers and daily rewards that keep working when players change the phone's clock |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://andreytransport.gumroad.com/l/mobile-game-performance-cpp"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/guide-mobile-perf.png" alt="Mobile Game Performance in C++" width="100%"></a>
+      <p><b>Mobile Game Performance in C++.</b> Field guide with runnable code: frame budgets, allocations, data layout, job systems, thermal limits.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://andreytransport.gumroad.com/l/tech-lead-os"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/tech-lead-os.png" alt="Tech Lead OS for Claude Code" width="100%"></a>
+      <p><b>Tech Lead OS for Claude Code.</b> Skills, commands and reviewer agents for PR review, CI log triage, onboarding, tech debt and flaky tests.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://andreytransport.gumroad.com/l/cpp-shipping-pack"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/cpp-shipping-pack.png" alt="C++ Shipping Pack" width="100%"></a>
+      <p><b>C++ Shipping Pack.</b> 4 Claude Code skills: Qt 5 to Qt 6 port, JNI bridge doctor, legacy C++ safety net, lockstep desync hunter.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://andreytransport.gumroad.com/l/ticksafe-godot"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/ticksafe-godot.png" alt="TickSafe for Godot 4" width="100%"></a>
+      <p><b>TickSafe for Godot 4.</b> Lives, chest timers and daily rewards that keep working when players change the phone's clock.</p>
+    </td>
+  </tr>
+</table>
 
 <br>
 
