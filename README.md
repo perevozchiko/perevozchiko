@@ -32,7 +32,9 @@ struct Developer {
         "patchwright: binary delta patches for game updates, C++23",
         "cpp-event-store: a C++20 TCP event log for Linux",
         "secretguard: keeps secrets away from AI coding agents, C++20",
+        "rigfit: which local LLM your computer can run, C++20",
         "HotPath: 11 free C++ performance skills for Claude Code",
+        "modelflip: catches agent regressions before a model switch, Go",
     };
     std::array side_projects { "Rust", "Go", "Swift" };
 };
@@ -65,7 +67,7 @@ struct Developer {
 
 <br>
 
-## 🧩 Open-source C++
+## 🧩 Open source
 
 ### 📦 [patchwright](https://github.com/perevozchiko/patchwright)
 
@@ -94,6 +96,19 @@ Keeps your secrets away from AI coding agents on macOS and Linux. One `cat .env`
 - **Knows your real secrets:** stores only salted SHA-256 fingerprints and recognises those exact values in files, commands, URLs, tool output and prompts.
 - **Fails closed and protects itself:** a single C++20 binary with no dependencies, about 4 ms per tool call, tested in CI on Linux and macOS.
 
+### 🖥 [rigfit](https://github.com/perevozchiko/rigfit)
+
+<img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/cpp20.svg" alt="C++20"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/cmake.svg" alt="CMake"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/github-actions.svg" alt="GitHub Actions"> <img src="https://img.shields.io/badge/license-MIT-1a1b27?style=flat-square" alt="MIT">
+
+<a href="https://github.com/perevozchiko/rigfit"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/rigfit.png" alt="rigfit picking the best local models for a machine with no GPU: qwen3:4b, gemma3:4b and llama3.2:3b at 11 to 13 tokens per second, with a ready llama-server command" width="100%"></a>
+
+Which local LLM your computer can actually run, how fast, and the exact command to start it. rigfit looks at the CPU, RAM, GPU and memory bandwidth, then picks the model, quantization, context length and KV cache type, and prints ready commands for llama.cpp, Ollama and LM Studio.
+
+- **Counts the context, not just the file size:** the KV cache is computed from the model's real attention layout, including grouped-query heads, sliding-window layers and hybrid models.
+- **Speed from measured memory bandwidth,** with MoE offload worked out (`--n-cpu-moe`); predictions land within about 10% of llama-bench on CPU.
+- **Reads GGUF headers** byte for byte to get exact memory figures, scans the models already on disk, and `rigfit verify` calibrates against real llama-bench runs.
+- **Offline, no dependencies,** [prebuilt binaries](https://github.com/perevozchiko/rigfit/releases) for Linux, macOS on Apple Silicon and Windows.
+
 ### 🔥 [HotPath](https://github.com/perevozchiko/cpp-hotpath-skills)
 
 <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/claude-code.svg" alt="Claude Code"> <img src="https://img.shields.io/badge/license-MIT-1a1b27?style=flat-square" alt="MIT">
@@ -101,6 +116,20 @@ Keeps your secrets away from AI coding agents on macOS and Linux. One `cat .env`
 <a href="https://github.com/perevozchiko/cpp-hotpath-skills"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/hotpath.png" alt="HotPath: 11 free C++ performance skills for Claude Code" width="100%"></a>
 
 Eleven free Claude Code skills that make the agent work like a C++ performance engineer: measure first, find the real hotspot, fix it, prove it with numbers. Profiling with perf, callgrind, Instruments, simpleperf and Tracy, honest microbenchmarks, allocation hunting, data layout, frame budgets, sanitizers, crash triage, build time and Qt threading.
+
+
+### 🔁 [modelflip](https://github.com/perevozchiko/modelflip)
+
+<img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/go.svg" alt="Go"> <img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/badges/github-actions.svg" alt="GitHub Actions"> <img src="https://img.shields.io/badge/license-Apache%202.0-1a1b27?style=flat-square" alt="Apache 2.0">
+
+<a href="https://github.com/perevozchiko/modelflip"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/modelflip.png" alt="modelflip comparing two models: pass rate drops from 96% to 67%, three tasks regressed, verdict do not switch" width="100%"></a>
+
+Know what breaks before you switch your agent to a new model. modelflip runs the same agent tasks on the current model and the candidate, several times each, against the same recorded tool responses, and says which tasks broke, which got flaky, what it costs, and whether the switch is safe.
+
+- **No SDK to wire in:** tools are described in YAML with recorded responses, so both models face exactly the same world and nothing touches production.
+- **Honest numbers:** several trials per task, a bootstrap interval for the pass-rate change, Fisher exact p-values, p50/p95 latency and token cost.
+- **Release gate for CI:** limits on regressed tasks, pass-rate drop, cost and latency; exit code 1 blocks the merge. Works as a GitHub Action.
+- **Any model:** OpenAI, Anthropic and anything OpenAI-compatible, including Ollama, vLLM and llama.cpp. One static binary, [prebuilt](https://github.com/perevozchiko/modelflip/releases) for Linux, macOS and Windows.
 
 <br>
 
@@ -125,8 +154,14 @@ Paid material from the same C++ work, on [Gumroad](https://andreytransport.gumro
       <p><b>C++ Shipping Pack.</b> 4 Claude Code skills: Qt 5 to Qt 6 port, JNI bridge doctor, legacy C++ safety net, lockstep desync hunter.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://andreytransport.gumroad.com/l/ticksafe-godot"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/ticksafe-godot.png" alt="TickSafe for Godot 4" width="100%"></a>
-      <p><b>TickSafe for Godot 4.</b> Lives, chest timers and daily rewards that keep working when players change the phone's clock.</p>
+      <a href="https://andreytransport.gumroad.com/l/cpp-cross-platform-starter"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/cpp-cross-platform-starter.png" alt="C++ Cross-Platform Starter" width="100%"></a>
+      <p><b>C++ Cross-Platform Starter.</b> One plain-CMake project for Linux, macOS, Windows, Android, iOS and WebAssembly, with presets, sanitizers, coverage and 12 CI jobs.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://andreytransport.gumroad.com/l/ticksafe-godot"><img src="https://raw.githubusercontent.com/perevozchiko/perevozchiko/master/assets/covers/ticksafe.png" alt="TickSafe for Godot, Unity and Unreal Engine" width="100%"></a>
+      <p><b>TickSafe.</b> Lives, chest timers and daily rewards that keep working when players change the phone's clock. For <a href="https://andreytransport.gumroad.com/l/ticksafe-godot">Godot 4</a>, <a href="https://andreytransport.gumroad.com/l/ticksafe-unity">Unity</a> and <a href="https://andreytransport.gumroad.com/l/ticksafe-unreal">Unreal Engine 5</a>.</p>
     </td>
   </tr>
 </table>
