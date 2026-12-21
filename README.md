@@ -225,10 +225,11 @@ Keyboard-driven hierarchical task manager and outliner for GTD: unlimited nestin
 | | Project | Description | Stack |
 | :---: | :--- | :--- | :--- |
 | 🗄 | [cpp-event-store](https://github.com/perevozchiko/cpp-event-store) | TCP event log for Linux: epoll networking, worker pool with backpressure, WAL with crash recovery (in progress) | `C++20` · `Linux` |
+| 📈 | [fulcrum](https://github.com/perevozchiko/fulcrum) | Limit order book and matching engine: price-time priority, limit and market orders, cancel and reduce, integer price ticks; tests and CI on Linux, macOS and Windows | `C++17` |
+| 🪖 | [Battle City](https://github.com/perevozchiko/battle-city) | 2D tank game with 10 levels and four enemy types; game logic tested without a window, [builds](https://github.com/perevozchiko/battle-city/releases) for Linux, macOS and Windows | `C++17` · `SFML` |
 | 📐 | [Graphic Plotter](https://github.com/perevozchiko/graphic-plotter) | Function graph plotter with an expression parser | `C++` · `Qt` |
-| 🪖 | [Battle City](https://github.com/perevozchiko/battle-city) | Remake of the classic tank game | `C++` · `SFML` |
 | 🤖 | [Taskvoy](https://github.com/perevozchiko/taskvoy) | Task board for AI agents: agents take tasks, a reviewer agent checks each report against the acceptance criteria | `Go` |
-| 🥗 | [NoviFood](https://github.com/perevozchiko/novifood) | Simple nutrition tracker for calories, meals and healthy habits | `TypeScript` |
+| 🥗 | [NoviFood](https://github.com/perevozchiko/novifood) | Nutrition tracker: log meals by text, voice or photo, count calories and macros, track weight | `TypeScript` · `Next.js` |
 | ⚙️ | [nvim-config](https://github.com/perevozchiko/nvim-config) · [dotfiles](https://github.com/perevozchiko/dotfiles) | My Neovim setup in Lua and shell configuration | `Lua` · `Shell` |
 
 <br>
